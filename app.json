@@ -1,29 +1,50 @@
 {
   "expo": {
-    "name": "BabyAssistant",
+    "name": "BABY Assistant",
     "slug": "BabyAssistant",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "dark",
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
-    },
-    "ios": {
-      "supportsTablet": true
+      "backgroundColor": "#04060e"
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#04060e"
+      },
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_CONTACTS",
+        "android.permission.CALL_PHONE",
+        "android.permission.SEND_SMS",
+        "android.permission.INTERNET",
+        "android.permission.VIBRATE"
+      ],
+      "package": "com.abdullahtallat.babyassistant"
     },
-    "web": {
-      "favicon": "./assets/favicon.png"
+    "plugins": [
+  [
+    "expo-contacts",
+    {
+      "contactsPermission": "Allow BABY to access your contacts"
+    }
+  ],
+  [
+    "expo-speech-recognition",
+    {
+      "microphonePermission": "Allow BABY to use your microphone",
+      "speechRecognitionPermission": "Allow BABY to recognize your speech"
+    }
+  ]
+],
+    "extra": {
+      "eas": {
+        "projectId": "b1b7245f-8379-4af8-ae63-8b4ab7ff79e3"
+      }
     }
   }
 }
